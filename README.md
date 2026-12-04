@@ -107,6 +107,7 @@
 | [2217-step-by-step-directions-from-a-binary-tree-node-to-another](https://github.com/hritiksingh66/LeetCode/tree/master/2217-step-by-step-directions-from-a-binary-tree-node-to-another) |
 | [2470-removing-stars-from-a-string](https://github.com/hritiksingh66/LeetCode/tree/master/2470-removing-stars-from-a-string) |
 | [2502-sort-the-people](https://github.com/hritiksingh66/LeetCode/tree/master/2502-sort-the-people) |
+| [2514-count-anagrams](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Hard/2514-count-anagrams/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -189,6 +190,7 @@
 | [1642-water-bottles](https://github.com/hritiksingh66/LeetCode/tree/master/1642-water-bottles) |
 | [1951-find-the-winner-of-the-circular-game](https://github.com/hritiksingh66/LeetCode/tree/master/1951-find-the-winner-of-the-circular-game) |
 | [2491-smallest-even-multiple](https://github.com/hritiksingh66/LeetCode/tree/master/2491-smallest-even-multiple) |
+| [2514-count-anagrams](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Hard/2514-count-anagrams/) | Hard |
 | [2645-pass-the-pillow](https://github.com/hritiksingh66/LeetCode/tree/master/2645-pass-the-pillow) |
 ## Recursion
 | Problem Name | Difficulty |
@@ -416,6 +418,7 @@
 | [2413-smallest-number-in-infinite-set](https://github.com/hritiksingh66/LeetCode/tree/master/2413-smallest-number-in-infinite-set) |
 | [2428-equal-row-and-column-pairs](https://github.com/hritiksingh66/LeetCode/tree/master/2428-equal-row-and-column-pairs) |
 | [2502-sort-the-people](https://github.com/hritiksingh66/LeetCode/tree/master/2502-sort-the-people) |
+| [2514-count-anagrams](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Hard/2514-count-anagrams/) | Hard |
 | [3225-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/hritiksingh66/LeetCode/tree/master/3225-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -478,6 +481,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/hritiksingh66/LeetCode/tree/master/0062-unique-paths) |
+| [2514-count-anagrams](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Hard/2514-count-anagrams/) | Hard |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -520,6 +524,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1777-determine-if-two-strings-are-close](https://github.com/hritiksingh66/LeetCode/tree/master/1777-determine-if-two-strings-are-close) |
+| [2514-count-anagrams](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Hard/2514-count-anagrams/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -536,4 +541,8 @@
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Easy/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1683-invalid-tweets](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Easy/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Easy/1757-recyclable-and-low-fat-products/) | Easy |
+## Fermat's Little Theorem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2514-count-anagrams](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Hard/2514-count-anagrams/) | Hard |
 <!---LeetCode Topics End-->
