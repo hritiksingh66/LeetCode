@@ -108,6 +108,7 @@
 | [2470-removing-stars-from-a-string](https://github.com/hritiksingh66/LeetCode/tree/master/2470-removing-stars-from-a-string) |
 | [2502-sort-the-people](https://github.com/hritiksingh66/LeetCode/tree/master/2502-sort-the-people) |
 | [2514-count-anagrams](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Hard/2514-count-anagrams/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -130,6 +131,7 @@
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/hritiksingh66/LeetCode/tree/master/2236-maximum-twin-sum-of-a-linked-list) |
 | [2470-removing-stars-from-a-string](https://github.com/hritiksingh66/LeetCode/tree/master/2470-removing-stars-from-a-string) |
 | [2846-robot-collisions](https://github.com/hritiksingh66/LeetCode/tree/master/2846-robot-collisions) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -329,6 +331,7 @@
 | [2553-total-cost-to-hire-k-workers](https://github.com/hritiksingh66/LeetCode/tree/master/2553-total-cost-to-hire-k-workers) |
 | [2645-pass-the-pillow](https://github.com/hritiksingh66/LeetCode/tree/master/2645-pass-the-pillow) |
 | [2846-robot-collisions](https://github.com/hritiksingh66/LeetCode/tree/master/2846-robot-collisions) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hritiksingh66/LeetCode/tree/main/LeetCode/Medium/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
